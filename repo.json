@@ -1,0 +1,85 @@
+{
+  "name": "brand-strategy-skills",
+  "title": "Brand Strategy Skills",
+  "headline": "brand strategy, from positioning and buyer personas to brand voice, business naming, taglines and a brand guide",
+  "description": "Brand strategy agent skills: positioning, naming, voice, brand guide",
+  "intro": "Brand Strategy Skills is a free, open-source collection of 17 agent skills for brand strategy: a brand discovery interview, competitor analysis, buyer personas, a positioning statement, a messaging framework, a brand voice guide, business name ideas with trademark and domain checks, taglines, a logo design brief and brand guidelines. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the common traps and the checks for one brand task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For founders, freelancers, small business owners and marketers who need brand work done properly without a large agency, and for consultants who want a repeatable process. You get skills that run a discovery interview, audit competitors, build audience profiles from evidence, write a positioning statement you can test, turn features into benefits, set a voice with examples, generate and screen names, write taglines and a true brand story, brief a designer, assemble a short brand guide, and audit every touchpoint for consistency. The agent drafts and checks; you decide, and nothing is published, bought or filed without your approval.",
+  "notice": "These skills help with brand research and drafting. A name or tagline screen is not legal clearance: trademark and advertising rules differ by country, so confirm names, marks and public claims with a qualified trademark or legal professional before you invest in them.",
+  "accent": "#5b1f3a",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "branding",
+    "brand-strategy",
+    "brand-positioning",
+    "brand-identity",
+    "brand-voice",
+    "brand-guidelines",
+    "brand-naming",
+    "buyer-persona",
+    "value-proposition",
+    "messaging",
+    "competitor-analysis",
+    "rebranding",
+    "marketing-strategy",
+    "small-business",
+    "startup-marketing"
+  ],
+  "tryFirst": [
+    {
+      "problem": "Our website sounds like every competitor. What actually makes us different?",
+      "skill": "positioning-statement"
+    },
+    {
+      "problem": "I need a name for my new business and every good one seems taken.",
+      "skill": "brand-name-generator"
+    },
+    {
+      "problem": "Is this business name already trademarked, and can I get the domain?",
+      "skill": "name-availability-check"
+    },
+    {
+      "problem": "Different people write our posts and emails and they all sound different.",
+      "skill": "brand-voice-guide"
+    },
+    {
+      "problem": "I don't really know who my customer is.",
+      "skill": "audience-profile-builder"
+    },
+    {
+      "problem": "Designers keep using the wrong logo, colours and fonts.",
+      "skill": "brand-guide-builder"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is a brand strategy?",
+      "a": "A brand strategy is the set of decisions about who the business serves, what customers compare it with and why they should choose it, and how it looks and sounds as a result. In practice it covers positioning, audience, messaging, voice, name and visual identity, written down so everyone applies them the same way."
+    },
+    {
+      "q": "How do I write a brand positioning statement?",
+      "a": "Name the target customer and their need, the category they would file you under, the one benefit you deliver better than the alternatives, and the proof. A common template is: For <customer> who <need>, <brand> is the <category> that <difference>; unlike <alternative>, we <proof>. Then swap in a competitor's name: if the sentence still fits, it is not a real difference."
+    },
+    {
+      "q": "How do I check if a business name is trademarked?",
+      "a": "Search the official trademark register of every country where you will trade, for the exact name and for similar spellings and sounds, in the classes that cover your goods and services, and include pending applications. A free domain or a registered company name does not mean the name is free to use as a brand. A quick screen only rules names out; a trademark attorney should clear the finalists."
+    },
+    {
+      "q": "What should brand guidelines include?",
+      "a": "For a small business: a one-line description of the brand, logo versions with clear space and minimum size, colour codes for screen and print with text pairs that pass a contrast check, one or two fonts with fallbacks, image examples, a short voice summary and real examples of the rules applied."
+    },
+    {
+      "q": "What is the difference between brand voice and tone?",
+      "a": "Voice is the brand's personality in writing and stays the same everywhere. Tone is how that voice adjusts to the moment: warmer in a complaint reply, plainer in an error message, lighter in a launch post."
+    },
+    {
+      "q": "When should a business rebrand?",
+      "a": "When the brand itself is the problem: a name that limits growth, a trademark conflict, a merger, or a look far behind the market. If sales are down because of product, price or channel, a new logo will not fix it, so choose the smallest change that solves the real problem."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "brand-strategy-skills",
+  "version": "1.0.0",
+  "description": "Brand strategy, from positioning and buyer personas to brand voice, business naming, taglines and a brand guide. 17 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/brand-strategy-skills/",
+  "repository": "https://github.com/asimcreative/brand-strategy-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "branding",
+    "brand-strategy",
+    "brand-positioning"
+  ]
+}

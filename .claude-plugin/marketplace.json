@@ -1,0 +1,16 @@
+{
+  "name": "brand-strategy-skills",
+  "description": "Brand strategy, from positioning and buyer personas to brand voice, business naming, taglines and a brand guide. 17 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "brand-strategy-skills",
+      "source": "./",
+      "description": "Brand strategy, from positioning and buyer personas to brand voice, business naming, taglines and a brand guide. 17 skills.",
+      "category": "productivity"
+    }
+  ]
+}
