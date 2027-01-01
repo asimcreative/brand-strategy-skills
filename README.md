@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/brand-strategy-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills help with brand research and drafting. A name or tagline screen is not legal clearance: trademark and advertising rules differ by country, so confirm names, marks and public claims with a qualified trademark or legal professional before you invest in them.
 
 ## Install
